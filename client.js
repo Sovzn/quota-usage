@@ -420,7 +420,7 @@ window.__ModuleLoader__.load({
 }
 `
 
-    function IconWallet({ size }) {
+    function IconCoin({ size }) {
       return h('svg', {
         width: size,
         height: size,
@@ -432,9 +432,10 @@ window.__ModuleLoader__.load({
         strokeLinejoin: 'round',
         'aria-hidden': 'true',
       },
-      h('rect', { x: 3.5, y: 6.5, width: 17, height: 13, rx: 3.25 }),
-      h('path', { d: 'M3.5 10.75h17' }),
-      h('circle', { cx: 16.75, cy: 14.75, r: 1.25, fill: 'currentColor', stroke: 'none' }))
+      h('circle', { cx: 12, cy: 12, r: 8.25 }),
+      h('path', { d: 'M9 8.5 12 12l3-3.5' }),
+      h('path', { d: 'M12 12v5.25' }),
+      h('path', { d: 'M9.5 13.75h5' }))
     }
 
     function IconRefresh({ size }) {
@@ -865,7 +866,7 @@ window.__ModuleLoader__.load({
           'aria-expanded': panel.open,
           onClick: () => { panelStore.toggle(triggerRef.current) },
         },
-        h('span', { className: 'quota-trigger-icon' }, h(IconWallet, { size: wide ? 16 : 18 })),
+        h('span', { className: 'quota-trigger-icon' }, h(IconCoin, { size: wide ? 16 : 18 })),
         wide ? h('span', { className: 'quota-trigger-label' }, t('label')) : null,
         wide ? h('span', { className: 'quota-trigger-value' }, value) : null))
     }
