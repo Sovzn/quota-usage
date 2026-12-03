@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Quota and usage",
+    "description": "Adds one entry at the bottom of the left sidebar, above Settings, showing the remaining DeepSeek balance. Click it to see the balance breakdown and the previous conversation's token usage (input, cache hit, output) with an estimated cost (peak hours are billed at 2×). The balance comes from the signed-in DeepSeek account or the configured DeepSeek API key; usage is read from the token counters in the session log without parsing chat content, so the amount is an estimate and not a bill. Turning the plugin off removes the entry and stops all balance and usage reads."
+  }
+}
